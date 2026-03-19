@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Runtime / generated app data
+data/
+logs/
+backups/
+receipts/
+reports/
+invoices/
+cleaner_reports/
+pics/
+
+# Local databases and exported files
+*.db
+*.pdf
+
+# Build / packaging
+build/
+dist/
+installer_output/
+*.spec
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
