@@ -17,6 +17,19 @@ A desktop management system for cleaning companies.
 - SAF-T export
 - Backup and restore
 - Desktop installer
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Scheduling
+![Scheduling](screenshots/Schedule.png)
+
+### Invoice System
+![Invoice](screenshots/Invoice.png)
+### Accounting 
+![Accounting](screenshots/Accounting.png)
+
 
 ## Tech Stack
 
